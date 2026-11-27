@@ -890,6 +890,7 @@ _Set of components without layout system_
 - [TW Elemetns for Vue](https://tw-elements.com/docs/standard/integrations/vue-integration/) - Vue integration with Tailwind CSS - a free, open-source UI Kit
 - [Origin UI Vue](https://originui-vue.pages.dev/) - Beautiful UI components built with Tailwind CSS and Vue
 - [@todovue/tv-ui](https://github.com/TODOvue/tv-ui) - A customizable, accessibility-first UI component library for Vue 3. [Docs](https://ui.todovue.blog/)
+- [Orvain UI](https://orvain.dev/) - Vue 3 + TypeScript design system with free components on npm (`@orvain/vue`), white-label tokens, a matching Figma library and a hosted MCP server for AI coding tools.
 
 #### Admin Template
 
